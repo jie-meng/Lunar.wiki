@@ -20,5 +20,7 @@ This wiki is intended to provide detail technical explanation, and tutorials.
 - [Api](Api)
 - [Plugins](Plugins)
 - [Extension tools](Extension-Tools)
+- [Downloads](Download)
+- [Screenshots](Screenshots)
 
 [1]: https://github.com/joshua-meng/Lunar
