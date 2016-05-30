@@ -9,7 +9,7 @@ You can customize auto-completion / goto-definition / extension_tools plugins yo
 Avs, Bash, Batch, CMake, CoffeeSript, CPP, CSharp, CSS, D, Diff, Fortran, Fortran77, Html, Idl, Java, JavaScript, Lua, Makefile, Matlab, Octave, Pascal, Perl, Po, PostScript, Pov, Properties, Python, Ruby, Spice, Sql, Tcl, Tex, Verilog, Vhdl, Xml, Yaml.
 
 
-This wiki is intended to provide detail technical explanation, and tutorials.
+This wiki intend to provide detail technical explanation, and tutorials.
 
 ## Contents ##
 
