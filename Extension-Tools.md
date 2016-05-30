@@ -10,7 +10,7 @@ Example:
 
 text_replace.lua
 
-Lunar did not implement search & replace function in GUI menu because this tool script can do itwell.
+Lunar did not implement search & replace function in GUI menu because this tool script can do it well.
 
 ```
 print(string.format("Replace text in path <%s>", file.currentPath()))
