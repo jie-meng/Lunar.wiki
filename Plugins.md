@@ -12,15 +12,40 @@ Except invariant apis and word-tips, there is another important part 'supplement
 
 Steps:
 
-1. Make a parse_supplement_api_xxx.lua.
+1. Make a parse_supplement_api_xxx.lua file.
 2. Add a function.
+
 	```
 	function parseSupplementApi(filename, cursor_line, project_src_dir)
 	```
-3. Implement it.
+
+3. Implement it:
 	- filename is current script file path.
 	- cursor_line is the cursor line of current document.
 	- project_src_dir is current script source dir which defined in extension.lua.
 	- Implement source-parsing procedure. Lunar has a build-in luaexec engine to compile plugin script, you can use standard lua libraries and base/file/regex in luaextend. You still can use sendLog(message) as a debug tool.
 	- Let parseSupplementApi return a table which contains current parsed supplement apis.
-4. Configure parse_supplement_api_xxx.lua in extension.lua
+4. Configure parse_supplement_api_xxx.lua in extension.lua.
+
+## How to write goto-definition plugin ##
+
+Goto-definition is easier to implement than auto-completion plugin. You only need to parse all the source files and make a table to record all the functions with their file path and line number. Then you can check which function would be the one user want to goto, just return them.
+
+Steps:
+
+1. Make a goto_xxx.lua file.
+2. Add a function.
+    
+    ```
+    function gotoDefinition(text, line, filename, project_src_dir)
+        
+    ```
+3. Implement it:
+    - text is the symbol user want to goto definition.
+    - line is selected symbol line.
+    - filename is current file path.
+    - project_src_dir is current script source dir which defined in extension.lua
+    - Implement goto-definition procedure. Lunar has a build-in luaexec engine to compile plugin script, you can use standard lua libraries and base/file/regex in luaextend. You still can use sendLog(message) as a debug tool.
+    - Let gotoDefinition return a table which contains all destinition user may want to goto. Destinition format is "{relative_path}\n{line_number}\n{line_text}".
+    - Configure goto_xxx.lua in extension.lua.
+
