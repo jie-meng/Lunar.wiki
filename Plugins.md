@@ -46,6 +46,6 @@ Steps:
     - filename is current file path.
     - project_src_dir is current script source dir which defined in extension.lua
     - Implement goto-definition procedure. Lunar has a build-in luaexec engine to compile plugin script, you can use standard lua libraries and base/file/regex in luaextend. You still can use sendLog(message) as a debug tool.
-    - Let gotoDefinition return a table which contains all destinition user may want to goto. Destinition format is "{relative_path}\n{line_number}\n{line_text}".
+    - Let gotoDefinition return a table which contains all destinitions user may want to goto. Destinition format is "{relative_path}\n{line_number}\n{line_text}".
     - Configure goto_xxx.lua in extension.lua.
 
