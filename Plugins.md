@@ -6,13 +6,9 @@ Traverse all the scripts under the project source directory, parse the content l
 
 ## How to write auto-completion plugin ##
 
-Auto-completion list would always be there even if you do not write a plugin, because the apis would be loaded when script file opened. What? you haven't prepare the api files? Auto-completion still there for the word-tip, except you disable the word-tip in cfg.
+Auto-completion list would always be there even if you do not write a plugin, because the invariant apis and word-tips would be loaded.
 
-So why do you need to write a plugin for auto-completion since apis and word-tip work well enough for you?
-
-Supplement apis.
-
-Supplement apis can help you get better programming experience with Lunar. Other than invariant apis defined in apis/... which loaded once for a script, supplement apis are dynamic add / remove when project source changed. Every time user save file, parse_supplement_api script execute and supplement apis update.
+Except invariant apis and word-tips, there is another important part 'supplement api' in auto-completion, supplement api can help you get better programming experience with Lunar. Other than invariant apis defined in apis/... which loaded once for a script, supplement api are dynamic add / remove when project source changed. Every time user save file, parse_supplement_api script execute and supplement apis update.
 
 Steps:
 
