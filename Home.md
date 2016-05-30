@@ -20,6 +20,7 @@ This wiki is intended to provide detail technical explanation, and tutorials.
 - [Api](Api)
 - [Plugins](Plugins)
 - [Extension tools](Extension-Tools)
+- [Supported files](Supported-Files)
 - [Downloads](Download)
 - [Screenshots](Screenshots)
 
