@@ -1,6 +1,6 @@
 # Lunar Wiki #
 
-![](assets/lunar_linux.png)
+![](https://github.com/joshua-meng/Lunar/wiki/assets/lunar_linux.png)
 
 [Lunar][1] is a lightweight cross-platform (MacOS, Linux, Windows) script editor for developers. 
 
