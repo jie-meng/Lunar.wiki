@@ -1,8 +1,8 @@
-Support all file types supported by QScintilla.
+Lunar support all file types supported by QScintilla.
 
-Without plugins implemented, these file in Lunar only got syntax-highlight.
+Without plugins implemented, these files in Lunar only got syntax-highlight.
 
-- avs  
+- avs
 - bash
 - batch
 - cmake
