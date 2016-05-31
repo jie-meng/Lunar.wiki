@@ -4,7 +4,7 @@ All extension-tools are [luaexec](https://github.com/joshua-meng/Util/wiki/Lua-E
 
 Write tool scripts and put them to extension_tools.
 
-Unlike plugins, extension_tools are not executed by Lunar build-in luaexec engine, these tool scripts are same as common scripts loaded by Lunar. So they can be not only lua scripts, but also python and other scripts which configured in extension.lua and have an executor. 
+Unlike plugins, extension_tools are not executed by Lunar build-in luaexec engine, these tool scripts are same as common scripts loaded by Lunar. So they can be not only lua scripts, but also python and other scripts which configured in extension.lua.
 
 Example:
 
