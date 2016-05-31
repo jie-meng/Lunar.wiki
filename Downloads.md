@@ -8,4 +8,4 @@ Not provided yet.
 
 ### Linux ###
 
-Since linux has so many distributions, build Lunar following [README](https://github.com/joshua-meng/Lunar) step by step is recommended.
+Since there are so many distributions for Linux, build Lunar following [README](https://github.com/joshua-meng/Lunar) step by step is recommended.
