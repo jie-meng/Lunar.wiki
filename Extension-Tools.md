@@ -1,4 +1,4 @@
-All extension-tools are [luaexec](https://github.com/joshua-meng/Util/wiki/Lua-Extension) scripts which can be executed by user like a tool on specified path.
+All extension-tools are [luaexec](https://github.com/joshua-meng/Util/wiki/Lua-Extension) scripts which can be executed like a tool on specified path.
 
 ## How to write ##
 
