@@ -4,8 +4,7 @@
 
 ### MacOS ###
 
-Not provided yet.
-
+Not provided yet, you have to build Lunar following [README](https://github.com/joshua-meng/Lunar) step by step.
 ### Linux ###
 
 Since there are so many distributions for Linux, build Lunar following [README](https://github.com/joshua-meng/Lunar) step by step is recommended.
