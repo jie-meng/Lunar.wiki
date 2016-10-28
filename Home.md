@@ -21,7 +21,6 @@ This wiki intend to provide detail technical explanation, and tutorials.
 - [Plugins](Plugins)
 - [Extension tools](Extension-Tools)
 - [Supported files](Supported-Files)
-- [Downloads](Downloads)
 - [Screenshots](Screenshots)
 
 [1]: https://github.com/joshua-meng/Lunar
