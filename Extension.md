@@ -25,10 +25,8 @@ if string.lower(file.fileExtension(name)) == "py" then
             auto_complete_type = 1,
             api = "apis/python",
             executor = "python3 -u",
-            goto_script = "plugins/goto_python.lua",
-            goto_definition_func = "gotoDefinition",
-            parse_supplement_api_script = "plugins/parse_supplement_api_python3.lua", 
-            parse_supplement_api_func = "parseSupplementApi",
+            plugin_goto = "plugins/goto_python.lua",
+            plugin_parse_api = "plugins/parse_supplement_api_python3.lua", 
             comment_line = "#"
             
             -- python2
@@ -36,8 +34,8 @@ if string.lower(file.fileExtension(name)) == "py" then
             --auto_complete_type = 1,
             --api = "apis/python/python.api",
             --executor = "python -u",
-            --parse_supplement_api_script = "plugins/parse_supplement_api_python.lua", 
-            --parse_supplement_api_func = "parseSupplementApi",
+            --plugin_goto = "plugins/goto_python.lua",
+            --plugin_parse_api = "plugins/parse_supplement_api_python.lua", 
             --comment_line = "#"
         }
 end
