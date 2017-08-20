@@ -1,4 +1,4 @@
-When Lunar startup first time, a cfg file under the app directory would generate if there is not one.
+When Lunar startup first time, a lunar.cfg file under the app directory would generate if there is not one.
 
 This is the config file of Lunar which you don't need to care about most of the time.
 
