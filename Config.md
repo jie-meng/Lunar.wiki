@@ -55,3 +55,12 @@ Record the Lunar window height when close, you do not need to change it.
 ### MainWindow.Width ###
 
 Record the Lunar window width when close, you do not need to change it.
+
+### Path.RecentProject ###
+
+Record the recent opened project path.
+
+### Path.RecentProject.Count ###
+
+The maximum number of recent project path can record.
+
