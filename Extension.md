@@ -126,5 +126,71 @@ function isLegalFile(filename)
 end
 ```
 
+### function findFiles(find_with_text) ###
 
+Find and sort files in current directory.
+
+```
+function compareFileWithLength(a, b)
+    local path_a, name_a = util.splitPathname(a)
+    local path_b, name_b = util.splitPathname(b)
+    if string.len(name_a) == string.len(name_b) then
+        return string.len(a) < string.len(b)
+    else
+        return string.len(name_a) < string.len(name_b)
+    end
+end
+
+function sortFoundFiles(files, find_with_text)
+    local result1 = {}
+    local result2 = {}
+    for _, v in ipairs(files) do
+        v = util.strReplaceAll(v, '\\', '/')
+        
+        local path, name = util.splitPathname(v)
+        if string.match(string.lower(name), find_with_text) then
+            if util.strStartWith(string.lower(name), find_with_text) then
+                table.insert(result1, v)
+            else
+                table.insert(result2, v)
+            end
+        end
+        
+        if #result1 + #result2 >= 100 then
+            break
+        end
+    end
+    
+    table.sort(result1, compareFileWithLength)
+    table.sort(result2, compareFileWithLength)
+    
+    for _, v in ipairs(result2) do
+        table.insert(result1, v)
+    end
+    
+    return result1
+end
+
+function findFiles(find_with_text)
+    find_with_text = string.lower(find_with_text)
+    local files = util.findFilesInDirRecursively(util.currentPath());
+    files = sortFoundFiles(files, find_with_text)
+
+    local result_files = {}
+    local non_legal_files = {}
+    for i, v in ipairs(files) do
+        if legalFileExtTable[util.fileExtension(v)] then
+            table.insert(result_files, v)
+        else
+            table.insert(non_legal_files, v)
+        end
+    end    
+    
+    for _, v in ipairs(non_legal_files) do
+        table.insert(result_files, v)
+    end
+    
+    return result_files
+end
+```
 

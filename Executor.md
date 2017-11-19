@@ -20,6 +20,6 @@ Python 2 & 3 are both supported, you should decide which one should be used in L
 
 MacOS and Linux have python installed. Windows users can install python from [python.org](https://www.python.org/). 
 
-### octave ###
+### Other executors ###
 
-[Octave](https://www.gnu.org/software/octave/) is supported by Lunar, install it and set the bin path to environment variable. 
+[node.js](https://nodejs.org/en/), [Octave](https://www.gnu.org/software/octave/), sh
