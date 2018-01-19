@@ -4,7 +4,7 @@
 
 [Lunar][1] is a lightweight cross-platform (MacOS, Linux, Windows) script editor for developers. 
 
-You can customize auto-completion / goto-definition / extension_tools plugins yourself for any language listed below.
+You can customize auto-completion / goto-definition / tools plugins yourself for any language listed below.
 
 Avs, Bash, Batch, CMake, CoffeeSript, CPP, CSharp, CSS, D, Diff, Fortran, Fortran77, Html, Idl, Java, JavaScript, Lua, Makefile, Matlab, Octave, Pascal, Perl, Po, PostScript, Pov, Properties, Python, Ruby, Spice, Sql, Tcl, Tex, Verilog, Vhdl, Xml, Yaml.
 
@@ -19,7 +19,7 @@ This wiki intend to provide detail technical explanation, and tutorials.
 - [Executor](Executor)
 - [Api](Api)
 - [Plugins](Plugins)
-- [Extension tools](Extension-Tools)
+- [Tools](Tools)
 - [Supported files](Supported-Files)
 - [Screenshots](Screenshots)
 

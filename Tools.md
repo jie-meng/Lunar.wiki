@@ -1,10 +1,10 @@
-All extension-tools are [luaexec](https://github.com/joshua-meng/Util/wiki/Lua-Extension) scripts which can be executed like a tool on specified path.
+Tools are [luaexec](https://github.com/joshua-meng/Util/wiki/Lua-Extension) scripts which can be executed like a tool on specified path.
 
 ## How to write ##
 
-Write tool scripts and put them to extension_tools.
+Write tool scripts and put them to tools.
 
-Unlike plugins, extension_tools are not executed by Lunar build-in luaexec engine, these tool scripts are same as common scripts loaded by Lunar. So they can be not only lua scripts, but also python and other scripts which configured in extension.lua.
+Unlike plugins, tools are not executed by Lunar build-in luaexec engine, these tool scripts are same as common scripts loaded by Lunar. So they can be not only lua scripts, but also python and other scripts which configured in extension.lua.
 
 Example:
 
@@ -53,6 +53,6 @@ print(string.format([[Replace all "%s" to "%s" in path <%s> ok.]], find_text, re
 
 ## How to use ##
 
-Open File explorer of Lunar, select directory and right-click, select extension_tools->xxx in pop-up menu.
+Open File explorer of Lunar, select directory and use shortcut key `CTRL (COMMAND on MacOS) + J` open context menu, select Tools->xxx.
 
 
